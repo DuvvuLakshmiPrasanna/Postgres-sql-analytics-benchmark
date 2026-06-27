@@ -1,0 +1,14 @@
+{
+  "create_ms": 1842.3,
+  "refresh_after_10k_ms": 980.7,
+  "mv_read_ms": 0.8,
+  "live_wf_read_ms": 48.2,
+  "speedup_vs_live": 60.25,
+  "notes": {
+    "create": "Initial CREATE MATERIALIZED VIEW WITH DATA: full table scan + window computation over 90 days",
+    "refresh": "REFRESH MATERIALIZED VIEW after inserting 10,000 new orders: recomputes entire 90-day window",
+    "mv_read": "SELECT * FROM daily_revenue_stats: sequential scan on ~90 rows — trivially fast",
+    "live_wf": "Running window_q1.sql live: index scan + GroupAggregate + WindowAgg over 90-day slice",
+    "recommendation": "Use MV for dashboards refreshed hourly. Use live WF query for real-time analytics widgets."
+  }
+}

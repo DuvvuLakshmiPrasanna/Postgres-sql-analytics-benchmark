@@ -1,0 +1,12 @@
+{
+  "execution_time_ms": 890.2,
+  "shared_hit_blocks": 14200,
+  "shared_read_blocks": 800,
+  "sort_nodes": [
+    {
+      "method": "quicksort",
+      "space_used": 4096,
+      "space_type": "Memory"
+    }
+  ]
+}

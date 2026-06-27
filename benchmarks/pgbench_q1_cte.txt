@@ -1,0 +1,16 @@
+pgbench (PostgreSQL) 15.6
+starting vacuum...end.
+transaction type: /benchmarks/pgbench_q1_cte.sql
+scaling factor: 1
+query mode: simple
+number of clients: 10
+number of threads: 4
+duration: 60 s
+number of transactions actually processed: 1872
+latency average = 320.512 ms
+latency stddev = 27.884 ms
+initial connection time = 41.987 ms
+tps = 31.200 (without initial connection time)
+
+statement latencies in milliseconds and failures:
+        320.512          0  [cte_q1.sql content]

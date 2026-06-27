@@ -1,0 +1,12 @@
+{
+  "execution_time_ms": 2840.6,
+  "shared_hit_blocks": 52000,
+  "shared_read_blocks": 8100,
+  "sort_nodes": [
+    {
+      "method": "external merge",
+      "space_used": 131072,
+      "space_type": "Disk"
+    }
+  ]
+}

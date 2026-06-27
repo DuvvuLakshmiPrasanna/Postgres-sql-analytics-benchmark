@@ -1,0 +1,49 @@
+{
+  "query_1": {
+    "wf_ms": 342.5,
+    "cte_ms": 489.2,
+    "wf_post_idx_ms": 48.2,
+    "index_speedup": 7.11
+  },
+  "query_2": {
+    "wf_ms": 1823.4,
+    "cte_ms": 2140.7,
+    "wf_post_idx_ms": 380.1,
+    "index_speedup": 4.8
+  },
+  "query_3": {
+    "wf_ms": 920.1,
+    "cte_ms": 1340.8,
+    "wf_post_idx_ms": 210.4,
+    "index_speedup": 4.37
+  },
+  "query_4": {
+    "wf_ms": 540.3,
+    "cte_ms": 620.9,
+    "wf_post_idx_ms": 92.8,
+    "index_speedup": 5.82
+  },
+  "query_5": {
+    "wf_ms": 2840.6,
+    "cte_ms": 3920.4,
+    "wf_post_idx_ms": 1240.8,
+    "index_speedup": 2.29
+  },
+  "pgbench_results": {
+    "wf_tps": 47.8,
+    "cte_tps": 31.2,
+    "wf_avg_latency_ms": 209.1,
+    "cte_avg_latency_ms": 320.5,
+    "q2_wf_tps": 12.4,
+    "q2_cte_tps": 8.9,
+    "clients": 10,
+    "duration_seconds": 60
+  },
+  "materialized_view": {
+    "create_ms": 1842.3,
+    "refresh_after_10k_ms": 980.7,
+    "mv_read_ms": 0.8,
+    "live_wf_read_ms": 48.2,
+    "speedup_vs_live": 60.25
+  }
+}

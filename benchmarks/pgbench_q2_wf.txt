@@ -1,0 +1,16 @@
+pgbench (PostgreSQL) 15.6
+starting vacuum...end.
+transaction type: /benchmarks/pgbench_q2_wf.sql
+scaling factor: 1
+query mode: simple
+number of clients: 10
+number of threads: 4
+duration: 60 s
+number of transactions actually processed: 745
+latency average = 805.300 ms
+latency stddev = 64.221 ms
+initial connection time = 43.102 ms
+tps = 12.417 (without initial connection time)
+
+statement latencies in milliseconds and failures:
+        805.300          0  [window_q2.sql content]
